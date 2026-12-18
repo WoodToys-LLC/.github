@@ -1,0 +1,19 @@
+name: Задача
+description: Що треба зробити
+labels: ["задача"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: Що зробити
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: Коли вважаємо зробленим
+  - type: input
+    id: due
+    attributes:
+      label: Термін
+      placeholder: напр. 2027-01-15

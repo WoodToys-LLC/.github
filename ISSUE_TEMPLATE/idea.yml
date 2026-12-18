@@ -1,0 +1,14 @@
+name: Ідея
+description: Ідея для асортименту, сайту чи бізнесу
+labels: ["ідея"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Ідея
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Навіщо це
